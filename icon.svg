@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Background image">
+  <defs>
+    <linearGradient id="bg-sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2440"/>
+      <stop offset="0.5" stop-color="#27204a"/>
+      <stop offset="1" stop-color="#3a2352"/>
+    </linearGradient>
+    <radialGradient id="bg-glow" cx="0.76" cy="0.2" r="0.72">
+      <stop offset="0" stop-color="#ff9ecf" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#ff9ecf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg-sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe4f2"/>
+      <stop offset="1" stop-color="#ffb3d9"/>
+    </linearGradient>
+    <clipPath id="bg-card">
+      <rect x="3" y="3" width="58" height="58" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bg-card)">
+    <rect x="3" y="3" width="58" height="58" fill="url(#bg-sky)"/>
+    <rect x="3" y="3" width="58" height="58" fill="url(#bg-glow)"/>
+    <g fill="none" stroke="#e6ecff" stroke-opacity="0.14">
+      <circle cx="43" cy="21" r="12"/>
+      <circle cx="43" cy="21" r="17"/>
+    </g>
+    <circle cx="43" cy="21" r="7" fill="url(#bg-sun)"/>
+    <path d="M3 47 L18 32 L29 43 L39 34 L61 51 L61 61 L3 61 Z" fill="#0c1224" opacity="0.5"/>
+    <path d="M3 51 L19 38 L31 47 L43 39 L61 53 L61 61 L3 61 Z" fill="#dbe4ff" opacity="0.2"/>
+    <path d="M3 56 L17 47 L28 54 L39 47 L61 58 L61 61 L3 61 Z" fill="#080b14" opacity="0.8"/>
+  </g>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Background image",
+    "description": "Paints a wallpaper behind the Harness interface. Choose from three bundled artworks — Cyrene, Elysia, and Remielle — or your own image, and adjust visibility, blur, and fit in Settings › General. Uploaded images stay in this browser.",
+    "detail": "docs/DETAIL.md"
+  }
+}

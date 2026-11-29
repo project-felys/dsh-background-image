@@ -1,0 +1,46 @@
+{
+  "name": "@local/background-image",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Wallpaper behind the DeepSeek Harness interface, with built-in artwork and visibility, blur, and fit controls in Settings › General.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "background",
+    "wallpaper"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "assets/*.jpg",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings-general"
+      ]
+    }
+  }
+}

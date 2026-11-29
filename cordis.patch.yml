@@ -1,0 +1,3 @@
+- insert:
+    - id: background-image
+      name: '@local/background-image'
